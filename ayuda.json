@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "textos": [
+  {
+   "titulo": "¿Qué hace la app cuando un canal se corta?",
+   "texto": "Los canales llegan por internet, y a veces la señal falla en el origen. No es tu tele ni la app.\n\n1. Junta reserva. Guarda unos segundos de video por adelantado, como un tanque de agua. Si la señal se corta un momento, sigues viendo sin darte cuenta.\n2. Aprende. Si un canal se corta seguido, junta más reserva. Por eso puede tardar unos segundos más en arrancar.\n3. Insiste. Si se corta del todo, vuelve a intentar y prueba otra señal del mismo canal, si la hay.\n4. Te avisa. Si se sigue cortando, puedes elegir \"Seguir esperando\" u \"Otro canal\".\n5. Pasa al siguiente. Si no hay forma de verlo, salta al próximo canal para no dejarte con la pantalla vacía. Más tarde puedes volver a probar.\n\n¿Se cortan todos los canales? Entonces puede ser tu internet: revisa el wifi o acerca el equipo al router."
+  },
+  {
+   "titulo": "¿Por qué saltó solo a otro canal?",
+   "texto": "El canal que elegiste no tenía señal en ese momento. La app probó todas sus direcciones y, como ninguna funcionó, pasó al siguiente. No se borró nada: más tarde puedes volver a ponerlo."
+  },
+  {
+   "titulo": "¿Por qué desapareció un canal?",
+   "texto": "Si un canal pasa 10 días seguidos sin señal, la app lo esconde. Sigue revisándolo todos los días y, cuando vuelve, aparece solo. Para ver cuáles son: Ajustes, Canales, Ocultos por falta de señal."
+  },
+  {
+   "titulo": "¿Qué significan los dibujitos al lado del nombre?",
+   "texto": "Estrella: es uno de tus favoritos.\nCandado: pide PIN para verlo.\nCC: trae subtítulos.\nGlobo: trae más de un idioma de audio.\n\nCC y el globo aparecen cuando la app los descubre, al ver el canal o en la revisión de cada día. Al principio puede que falten algunos."
+  },
+  {
+   "titulo": "¿Cómo pongo subtítulos o cambio el idioma del audio?",
+   "texto": "Mientras ves el canal, mantén OK presionado y elige Subtítulos o Audio. Si no aparecen, ese canal no los trae. La app recuerda lo que elegiste en cada canal."
+  },
+  {
+   "titulo": "¿Cómo agrego o quito un favorito?",
+   "texto": "Mantén OK presionado sobre el canal y elige Agregar a favoritos. Para quitarlo, haz lo mismo y elige Quitar de favoritos. Los encuentras juntos en el menú, en Favoritos."
+  },
+  {
+   "titulo": "¿Cómo bloqueo un canal con PIN?",
+   "texto": "Mantén OK presionado sobre el canal y elige Bloquear con PIN. El zapping lo salta y para verlo hay que escribir el PIN. Para desbloquearlo, haz lo mismo y elige Quitar el bloqueo. Por ahora el PIN es 1234 en todos los equipos."
+  },
+  {
+   "titulo": "¿Cómo uso el control remoto?",
+   "texto": "Arriba y abajo: cambiar de canal.\nDerecha: volver al canal anterior.\nOK: abrir el menú.\nOK presionado: opciones del canal.\nAtrás: cerrar lo que esté abierto. Dos veces seguidas, salir."
+  },
+  {
+   "titulo": "¿Cómo hago para que se apague sola?",
+   "texto": "Hay dos formas, las dos en Ajustes, Apagar solo.\n\nApagado programado: eliges una hora. Sirve para dormirte viendo la tele. Vale por esa noche, o puedes repetirlo todos los días.\nApagado automático: se cierra si nadie toca el control durante el tiempo que elijas.\n\nLas dos avisan antes. Para que además se apague el equipo, Android pide un permiso por única vez."
+  },
+  {
+   "titulo": "¿Por qué algunos canales no tienen programación?",
+   "texto": "La programación sale de la guía que trae tu lista. Si la lista no trae guía, o el canal no figura en ella, no hay programación para mostrar. Los horarios también pueden correrse unos minutos."
+  },
+  {
+   "titulo": "¿Qué hago si un canal funciona mal?",
+   "texto": "Mantén OK presionado sobre el canal y elige Informar un problema. A soporte le llega un aviso con el canal y lo que pasó."
+  },
+  {
+   "titulo": "¿Cómo paso mis favoritos a otra tele?",
+   "texto": "En esta tele: Ajustes, Copiar a otra tele, Crear un código. En la otra: el mismo lugar, Escribir un código. Vale por 24 horas."
+  },
+  {
+   "titulo": "¿Cómo agrando la letra?",
+   "texto": "Ajustes, Pantalla e idioma, Tamaño de la letra, Grande. Se vuelve desde el mismo lugar."
+  },
+  {
+   "titulo": "¿Cómo actualizo la app?",
+   "texto": "Cuando hay una versión nueva, la app te avisa al abrirla. Si eliges Continuar no pasa nada: queda un puntito en Ajustes y la instalas cuando quieras desde Ajustes, La app, Buscar actualizaciones."
+  }
+ ]
+}
