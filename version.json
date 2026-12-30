@@ -2,10 +2,10 @@
   "registro": "https://script.google.com/macros/s/AKfycbzwxexeEwjijtA0-wpivqO8pKPHjolz6rOvO2rnj0wBPWkpf36-6Buo2x0Od-2_Q4Eg0g/exec",
   "mudanza": "",
   "general": {
-    "numero": 100,
-    "nombre": "1.0.0",
-    "apk": "https://github.com/GuiyoAR/osito-tv/releases/download/v1.0.0/OsitoTV-1.0.0.apk",
-    "sha256": "d649c75d8c9595edda49eeee13a7484fd2101f12d53d4af542bfc6c35a277a64",
+    "numero": 101,
+    "nombre": "1.0.1",
+    "apk": "https://github.com/GuiyoAR/osito-tv/releases/download/v1.0.1/OsitoTV-1.0.1.apk",
+    "sha256": "0f46133ce914c0f7a0015d6d287ee789ac9907a32af5e99b2722fa1d9c87f51f",
     "cambios": []
   },
   "prueba": {
